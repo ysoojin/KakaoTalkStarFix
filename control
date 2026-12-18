@@ -1,0 +1,9 @@
+Package: local.rememberstar
+Name: RememberStar
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Description: Experimental saved emoticon tab preference for KakaoTalk 26.6.5
+Maintainer: Local
+Author: Local
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 17.0)
